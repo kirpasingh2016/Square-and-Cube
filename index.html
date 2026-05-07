@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Square and Cube</title>
+    <style>
+        body{
+            text-align: center;
+            align-items: center;
+            font-weight: 900;
+            font-size: 24px;
+            font-family:sans-serif;
+        }
+        #number{
+            color: red;
+        }
+        button{
+           padding: 10px 20px; 
+           border-radius: 10px;
+            font-family:sans-serif;
+            background-color:  rgb(200, 69, 69);
+            color: white;
+            font-weight: 900;
+
+           
+        }
+        button:hover{
+            cursor: pointer;
+            background-color: rgb(114, 38, 38);
+        }
+    </style>
+</head>
+<body>
+
+<p id="number"></p>
+<p id="square"></p>
+<p id="cube"></p>
+
+<button onclick="math()">Run</button>
+    <script>
+
+        function math(){
+ let usernum = document.getElementById("number")
+        let displaysquare = document.getElementById("square")
+        let displaycube = document.getElementById("cube")
+
+
+
+       let number = prompt("Enter a number to see its square(a*a) and cube(a*a*a)" )
+      
+
+       let square = number * number
+      
+
+       let cube = number * number * number
+ 
+       usernum.innerHTML=`Number : ${number}`
+    displaysquare.innerHTML=`Square : ${square}`
+       displaycube.innerHTML=`Cube : ${cube } ` 
+
+        }
+
+       
+    //    document.write("Number:" + number )
+
+        
+    //    document.write("<br>")
+    //    document.write("Square:" + square)
+    //    document.write("<br>")
+
+    //    document.write("Cube:" + cube)
+
+                     
+
+
+
+
+       
+    </script>
+</body>
+</html>
